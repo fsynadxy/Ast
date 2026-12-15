@@ -5,3 +5,7 @@ out/*.mp4
 out/*.gif
 out/Player.html
 blink-test.png
+music/
+*.m4a
+*.mp3
+*.wav

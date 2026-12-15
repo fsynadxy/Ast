@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>白龙少女 · 六秒循环</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>白龙少女 · 二十七秒</title><style>
 *{box-sizing:border-box}body{margin:0;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#493340;background:white;height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:stretch}
 header,footer,nav,.ctrl{display:flex;align-items:center}header{padding:16px max(16px,4vw);justify-content:space-between;border-bottom:1px solid #eee8eb;gap:14px}
 h1{font-family:"Songti SC","Noto Serif CJK SC",serif;font-size:23px;letter-spacing:.1em;font-weight:700;margin:0;display:flex;align-items:center;gap:14px}
@@ -10,7 +10,7 @@ main{flex:1;overflow:hidden;position:relative;touch-action:manipulation}main vid
 <header><h1><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 20Q1 21 5 5Q8 15 14 11L20 16L26 11Q32 15 35 5Q39 21 23 20L20 27ZM5 21Q13 22 20 35Q27 22 35 21M17 8L20 2L23 8L20 13Z"/></svg>白龙少女</h1>
 <nav><button aria-pressed="true">全身</button><button>眨眼</button><button>发丝与翼</button><button>鳞尾</button></nav></header>
 <main><video id="v" playsinline muted autoplay loop preload="auto" src="data:video/mp4;base64,@@MP4@@"></video></main>
-<footer><div class="ctrl"><button id="play" aria-label="播放或暂停"><svg viewBox="0 0 20 20" fill="currentColor"><path id="icon" d="M4 2V18L18 10Z"/></svg></button><input id="bar" type="range" value="0" min="0" max="5999" step="1" aria-label="播放进度"><output id="timestamp">0.00 / 6.00</output><button id="speed" title="播放速度">1×</button><button id="expand" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 4H4V9M15 4H20V9M9 20H4V15M15 20H20V15"/></svg></button></div></footer>
+<footer><div class="ctrl"><button id="play" aria-label="播放或暂停"><svg viewBox="0 0 20 20" fill="currentColor"><path id="icon" d="M4 2V18L18 10Z"/></svg></button><input id="bar" type="range" value="0" min="0" max="26999" step="1" aria-label="播放进度"><output id="timestamp">0.00 / 27.00</output><button id="sound" title="声音" hidden>开声</button><button id="speed" title="播放速度">1×</button><button id="expand" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 4H4V9M15 4H20V9M9 20H4V15M15 20H20V15"/></svg></button></div></footer>
 <script>
 const $=id=>document.getElementById(id),v=$('v'),buttons=[...document.querySelectorAll('nav button')],track=$('bar'),main=document.querySelector('main');
 const views=[[0,0,1600,2000],[624,0,424,486],[0,39,905,833],[810,1033,762,923]];
@@ -24,9 +24,12 @@ new ResizeObserver(layout).observe(main);layout()
 function toggle(){if(v.paused)v.play();else v.pause()}
 $('play').onclick=v.onclick=toggle
 v.onplay=v.onpause=()=>$('icon').setAttribute('d',v.paused?'M4 2V18L18 10Z':'M3 2H8V18H3ZM12 2H17V18H12Z')
-function tick(){track.value=Math.round(1000*v.currentTime);$('timestamp').textContent=v.currentTime.toFixed(2)+' / 6.00';requestAnimationFrame(tick)}tick()
+const length=()=>isFinite(v.duration)?v.duration:27
+v.onloadedmetadata=()=>{track.max=Math.round(1000*length())-1;$('sound').hidden=v.audioTracks?v.audioTracks.length===0:false}
+$('sound').onclick=()=>{v.muted=!v.muted;$('sound').textContent=v.muted?'开声':'静音';if(v.paused)v.play()}
+function tick(){track.value=Math.round(1000*v.currentTime);$('timestamp').textContent=v.currentTime.toFixed(2)+' / '+length().toFixed(2);requestAnimationFrame(tick)}tick()
 track.oninput=()=>v.currentTime=track.value/1000
 $('speed').onclick=()=>{v.playbackRate=v.playbackRate===1?.5:v.playbackRate===.5?.25:1;$('speed').textContent=v.playbackRate+'×'}
 $('expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()??v.webkitEnterFullscreen?.()
-addEventListener('keydown',e=>{if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}if(e.target!==track&&['ArrowLeft','ArrowRight'].includes(e.key)){v.pause();v.currentTime=(6+v.currentTime+(e.key==='ArrowRight'?1:-1)/30)%6}})
+addEventListener('keydown',e=>{if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}if(e.target!==track&&['ArrowLeft','ArrowRight'].includes(e.key)){v.pause();v.currentTime=(length()+v.currentTime+(e.key==='ArrowRight'?1:-1)/30)%length()}})
 </script></body></html>

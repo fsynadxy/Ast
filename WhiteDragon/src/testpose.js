@@ -9,5 +9,5 @@ for(let i=0;i<rest.length;i+=4){
  err+=delta
 }
 console.log('Generated rest vs vector',max,count,err/(2244*2804),box)
-let start=one(0),end=one(180)
+let start=one(0),end=one(810)
 console.log('Cycle endpoint',start.equals(end),crypto.createHash('sha256').update(start).digest('hex'))
