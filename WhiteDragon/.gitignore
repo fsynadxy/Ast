@@ -1,0 +1,7 @@
+src/node_modules/
+build/*
+!build/id
+out/*.mp4
+out/*.gif
+out/Player.html
+blink-test.png
