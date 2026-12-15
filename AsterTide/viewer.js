@@ -1,0 +1,5 @@
+const fs=require('fs')
+const doc=fs.readFileSync('stage.html','utf8')
+const svg=fs.readFileSync('out/AsterTide-lite.svg','utf8')
+const track=fs.readFileSync('aria.m4a').toString('base64')
+fs.writeFileSync('out/AsterTide.html',doc.replace('@@film@@',()=>svg).replace('@@sound@@',()=>track))

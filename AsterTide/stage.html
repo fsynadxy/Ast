@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>星潮 · Aster Tide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0c0815;color:#fce3cc}body{margin:0;display:flex;flex-flow:column;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 52% 38%,#352239,#140d22 57%,#090810);font:14px Georgia,serif}
+main{width:min(100vw,calc((100dvh - 103px)*.75));max-width:1080px}
+header{display:flex;align-items:center;gap:12px;padding:12px 0;justify-content:center;letter-spacing:.21em;color:#f7d0bf}
+header b{font:normal 16px "Songti SC","SimSun",serif;letter-spacing:.38em}
+header span{font-size:11px} header:before,header:after{content:'';height:1px;width:11%;background:linear-gradient(90deg,transparent,#ae7f75)}
+header:after{transform:scaleX(-1)}
+figure{margin:0;position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;cursor:pointer;background:#171428;box-shadow:0 18px 40px #07010e63}
+figure>svg{display:block;width:100%;height:100%}
+button{color:inherit;border:none;cursor:pointer;background:none;padding:0;display:grid;place-items:center;min-width:38px;height:40px}
+footer{position:relative;display:flex;align-items:center;gap:6px;font:12px system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:7px 8px 8px}
+#time{width:76px;white-space:nowrap;text-align:center;color:#ebccc4}
+input{margin:0;min-width:10px;flex:1;appearance:none;height:22px;background:linear-gradient(to right,#ffcaa9 var(--at,0%),#67495d var(--at,0%)) left center/100% 2px no-repeat}
+input::-webkit-slider-thumb{appearance:none;width:11px;height:11px;border-radius:50%;background:#ffe1cb;box-shadow:0 0 10px #f2a289}
+#prompt{position:absolute;left:50%;bottom:13%;transform:translateX(-50%);border-radius:30px;border:1px solid #ffdeba96;background:#24142ed9;box-shadow:0 10px 27px #1b13305c;backdrop-filter:blur(12px);padding:13px 23px;display:flex;align-items:center;gap:9px;letter-spacing:.15em;font:14px system-ui;white-space:nowrap;color:#fff3e4}
+#prompt[hidden],button[hidden]{display:none}
+figure:fullscreen{background:#090810;display:grid;place-items:center}
+figure:fullscreen>svg{width:min(100vw,75vh);height:min(100vh,133.333vw)}
+@media(orientation:landscape) and (max-height:540px){header{display:none}main{width:calc((100dvh - 52px)*.75)}footer{padding:5px 0}#time{width:40px;overflow:hidden;text-align:left}}
+</style></head>
+<body>
+<main>
+<header><b>星潮</b>✧<span>ASTER TIDE</span></header>
+<figure tabindex="0" aria-label="点击播放或暂停">@@film@@<div id="prompt"><span>▶</span> 播放原声动画</div></figure>
+<footer>
+<button id="play" aria-label="播放">▶</button>
+<input aria-label="播放位置" type="range" min="0" max="27" step=".01" value="0">
+<span id="time">0:00 / 0:27</span>
+<button id="full" aria-label="全屏"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M1 7V1H7M13 1H19V7M19 13V19H13M7 19H1V13"/></svg></button>
+</footer>
+</main>
+<audio preload="auto" src="data:audio/mp4;base64,@@sound@@"></audio>
+<script>
+const one=q=>document.querySelector(q),a=one('audio'),s=one('figure>svg'),f=one('figure'),hint=one('#prompt'),btn=one('#play'),seek=one('input'),full=one('#full')
+s.pauseAnimations();s.setCurrentTime(0)
+function snap(t=a.currentTime){
+ s.setCurrentTime(t)
+ seek.value=t; progress(t)
+}
+function progress(t){
+ seek.style.setProperty('--at',t/27*100+'%')
+ one('#time').textContent='0:'+String(Math.floor(t)).padStart(2,'0')+' / 0:27'
+}
+async function toggle(){
+ if(!a.paused)return a.pause()
+ if(a.ended||a.currentTime>=26.99)a.currentTime=0
+ try{await a.play()}catch{hint.hidden=false;hint.textContent="请用支持 AAC 的浏览器打开"}
+}
+function state(playing){
+ btn.textContent=playing?'❚❚':'▶'
+ btn.setAttribute('aria-label',playing?'暂停':'播放')
+ hint.hidden=playing||(a.currentTime>.02&&a.currentTime<26.97)
+ if(!playing)hint.textContent=a.currentTime>=26.97?'↻  重新播放':'▶  继续播放'
+}
+a.onplaying=()=>{state(true);snap();s.unpauseAnimations()}
+a.onwaiting=()=>s.pauseAnimations()
+a.onpause=()=>{s.pauseAnimations();snap();state(false)}
+a.onended=()=>{s.pauseAnimations();snap(27);state(false)}
+a.ontimeupdate=()=>{if(a.paused)return;let t=a.currentTime;progress(t);seek.value=t;if(Math.abs(s.getCurrentTime()-t)>.09)s.setCurrentTime(t)}
+a.onseeked=()=>{snap();if(!a.paused)s.unpauseAnimations()}
+seek.oninput=()=>{a.currentTime=+seek.value;snap(+seek.value)}
+btn.onclick=f.onclick=toggle
+if(!f.requestFullscreen)full.hidden=true
+full.onclick=()=>f.requestFullscreen()
+document.addEventListener('visibilitychange',()=>{if(document.hidden)a.pause()})
+document.onkeydown=e=>{if(e.code=='Space'||(e.code=='Enter'&&e.target==f)){e.preventDefault();toggle()}}
+</script></body></html>

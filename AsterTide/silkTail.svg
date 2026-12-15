@@ -1,0 +1,114 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1408" height="1759" viewBox="0 0 1408 1759"><defs>
+<linearGradient id="sktPearl" x1=".6" x2=".4" y2="1">
+<stop stop-color="#debed9"/><stop offset=".24" stop-color="#fbebf3"/><stop offset=".59" stop-color="#efd9e9"/><stop offset="1" stop-color="#e1c0d9"/>
+</linearGradient>
+<linearGradient id="sktEnamel" x1=".4" x2=".12" y2="1">
+<stop stop-color="#e2c9da"/><stop offset=".36" stop-color="#fff4fc"/><stop offset=".79" stop-color="#dabace"/><stop offset="1" stop-color="#f6eff7"/>
+</linearGradient>
+<linearGradient id="sktGlaze" gradientUnits="userSpaceOnUse" x1="949" y1="851" x2="884" y2="980">
+<stop stop-color="#73456a" stop-opacity=".3"/><stop offset=".12" stop-color="#945e85" stop-opacity=".45"/>
+<stop offset=".32" stop-color="#bf8fb4" stop-opacity=".26"/><stop offset=".53" stop-color="#b789a9" stop-opacity=".28"/>
+<stop offset=".82" stop-color="#703754" stop-opacity=".44"/><stop offset="1" stop-color="#dbb9ce" stop-opacity=".45"/>
+</linearGradient>
+<linearGradient id="sktCast" x1=".26" x2=".98" y1=".45" y2=".24">
+<stop stop-color="#66385a" stop-opacity=".45"/><stop offset=".6" stop-color="#ab7599" stop-opacity=".15"/><stop offset="1" stop-color="#fff2f4" stop-opacity=".08"/>
+</linearGradient>
+<path id="sktSpine" d="M741 758Q836 829 918 883C975 914 1012 915 1089 948Q1110 959 1128 975L1106 1045Q1025 1006 973 990Q873 979 739 903Z"/>
+<clipPath id="sktC"><path d="M741 758Q836 829 918 883C975 914 1012 915 1089 948Q1110 959 1128 975L1106 1045Q1025 1006 973 990Q873 979 739 903Z"/></clipPath>
+<g id="sktLozenge">
+<path d="M-36 0Q-12 -7 0 -17Q12 -8 34 0Q14 7 0 17Q-16 6 -36 0" fill="url(#sktEnamel)" stroke="#a6708b" stroke-width=".94"/>
+<path d="M0 -17Q11 -10 33 0Q18 -4 10 -8Q-4 -16 -18 -10Z" fill="#ac6f91" opacity=".4"/>
+<path d="M-26 -2Q-9 -11 1 -13L23 -3Q1 -7 -26 -2" fill="#fff8ff" opacity=".88"/>
+<path d="M-23 5Q0 12 27 1L0 15Z" fill="#fffcff" opacity=".4"/>
+<path d="M-31 1Q-9 6 0 17L19 8Q13 13 -2 20Z" fill="#af7890" opacity=".53"/>
+<path d="M-30 1Q-11 4 0 14M1 14L13 10" stroke="#fffaff" stroke-width=".85" fill="none"/>
+</g></defs>
+<path d="M1155 1038L1195 1052L1210 1070L1217 1093L1167 1082Z" fill="url(#sktEnamel)"/>
+<path d="M1020 983L1065 1037L1112 1067L1082 1040Z" fill="#cda5bf"/>
+<use xlink:href="#sktSpine" fill="url(#sktPearl)" stroke="#ad7c9b" stroke-width="1.3"/>
+<g clip-path="url(#sktC)">
+<use xlink:href="#sktLozenge" transform="translate(1188 902.1) rotate(15.2) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1130 893.2) rotate(17.5) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1072 881.2) rotate(19.7) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1014 866.3) rotate(21.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(956 848.5) rotate(24.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(898 827.6) rotate(26.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(840 803.9) rotate(28.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(782 777.1) rotate(30.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1159 915.0) rotate(16.4) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1101 904.6) rotate(18.6) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1043 891.1) rotate(20.8) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(985 874.8) rotate(23.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(927 855.4) rotate(25.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(869 833.1) rotate(27.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(811 807.9) rotate(29.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(753 779.6) rotate(30.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1188 936.1) rotate(15.2) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1130 927.2) rotate(17.5) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1072 915.2) rotate(19.7) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1014 900.3) rotate(21.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(956 882.5) rotate(24.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(898 861.6) rotate(26.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(840 837.9) rotate(28.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(782 811.1) rotate(30.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1159 949.0) rotate(16.4) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1101 938.6) rotate(18.6) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1043 925.1) rotate(20.8) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(985 908.8) rotate(23.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(927 889.4) rotate(25.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(869 867.1) rotate(27.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(811 841.9) rotate(29.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(753 813.6) rotate(30.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1188 970.1) rotate(15.2) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1130 961.2) rotate(17.5) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1072 949.2) rotate(19.7) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1014 934.3) rotate(21.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(956 916.5) rotate(24.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(898 895.6) rotate(26.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(840 871.9) rotate(28.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(782 845.1) rotate(30.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1159 983.0) rotate(16.4) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1101 972.6) rotate(18.6) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1043 959.1) rotate(20.8) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(985 942.8) rotate(23.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(927 923.4) rotate(25.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(869 901.1) rotate(27.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(811 875.9) rotate(29.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(753 847.6) rotate(30.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1188 1004.1) rotate(15.2) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1130 995.2) rotate(17.5) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1072 983.2) rotate(19.7) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1014 968.3) rotate(21.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(956 950.5) rotate(24.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(898 929.6) rotate(26.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(840 905.9) rotate(28.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(782 879.1) rotate(30.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1159 1017.0) rotate(16.4) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1101 1006.6) rotate(18.6) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1043 993.1) rotate(20.8) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(985 976.8) rotate(23.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(927 957.4) rotate(25.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(869 935.1) rotate(27.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(811 909.9) rotate(29.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(753 881.6) rotate(30.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1188 1038.1) rotate(15.2) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1130 1029.2) rotate(17.5) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1072 1017.2) rotate(19.7) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1014 1002.3) rotate(21.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(956 984.5) rotate(24.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(898 963.6) rotate(26.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(840 939.9) rotate(28.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(782 913.1) rotate(30.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1159 1051.0) rotate(16.4) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1101 1040.6) rotate(18.6) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(1043 1027.1) rotate(20.8) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(985 1010.8) rotate(23.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(927 991.4) rotate(25.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(869 969.1) rotate(27.1) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(811 943.9) rotate(29.0) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktLozenge" transform="translate(753 915.6) rotate(30.9) skewX(20) scale(.91 1)"/>
+<use xlink:href="#sktSpine" fill="url(#sktGlaze)"/>
+<use xlink:href="#sktSpine" fill="url(#sktCast)"/>
+<path d="M761 773Q896 886 984 914Q1081 943 1144 977" fill="none" stroke="#fff6ff" stroke-width="2" opacity=".6"/>
+</g>
+</svg>
